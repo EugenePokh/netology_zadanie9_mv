@@ -1,0 +1,11 @@
+﻿1. data (размещение наших датасетов)
+2. Установка Python
+https://www.python.org/downloads/windows/
+
+3. Установка CUDA
+https://developer.nvidia.com/cuda-toolkit
+
+4. Установка фреймворков и бибилиотек
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+pip install matplotlib
+pip install numpy
